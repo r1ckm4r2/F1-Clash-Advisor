@@ -11,7 +11,6 @@ When a player says "I have Russell Rare at level 2", find Russell in the Rare ta
 - **TOT** – Total Value
 - **SRS** – Series this rarity is designed for (Legendary = 0, usable anywhere)
 
-> ⚠️ Level 3+ stat tables to be added as data is provided.
 
 ---
 
@@ -47,7 +46,7 @@ When a player says "I have Russell Rare at level 2", find Russell in the Rare ta
 ## Rare Drivers
 
 | Driver | SRS | OVT L1 | DEF L1 | QUA L1 | RST L1 | TYR L1 | TOT L1 | OVT L2 | DEF L2 | QUA L2 | RST L2 | TYR L2 | TOT L2 |  OVT L3 | DEF L3 | QUA L3 | RST L3 | TYR L3 | TOT L3 | OVT L4 | DEF L4 | QUA L4 | RST L4 | TYR L4 | TOT L4 | OVT L5 | DEF L5 | QUA L5 | RST L5 | TYR L5 | TOT L5 | OVT L6 | DEF L6 | QUA L6 | RST L6 | TYR L6 | TOT L6 | OVT L7 | DEF L7 | QUA L7 | RST L7 | TYR L7 | TOT L7 | OVT L8 | DEF L8 | QUA L8 | RST L8 | TYR L8 | TOT L8 | OVT L9 | DEF L9 | QUA L9 | RST L9 | TYR L9 | TOT L9 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Bortoleto | 1 | 19 | 3 | 11 | 15 | 7 | 55 | 22 | 6 | 14 | 18 | 10 | 70 | 26 | 9 | 17 | 22 | 13 | 87 | 29 | 12 | 21 | 25 | 16 | 103 | 33 | 15 | 24 | 29 | 20 | 121 | 37 | 18 | 27 | 32 | 23 | 137 | 40 | 21 | 31 | 35 | 26 | 153 | 44 | 24 | 34 | 39 | 29 | 170 | 47 | 27 | 37 | 42 | 32 | 185 | 
 | Bottas | 2 | 11 | 12 | 14 | 13 | 15 | 65 | 14 | 15 | 18 | 17 | 20 | 84 | 16 | 18 | 22 | 20 | 24 | 100 | 18 | 21 | 26 | 23 | 28 | 116 | 21 | 24 | 30 | 27 | 33 | 135 | 23 | 27 | 34 | 30 | 37 | 151 | 25 | 29 | 37 | 33 | 41 | 165 | 28 | 32 | 41 | 37 | 46 | 184 | 30 | 35 | 45 | 40 | 50 | 200 | 
 | Colapinto | 5 | 24 | 26 | 25 | 27 | 23 | 125 | 27 | 30 | 28 | 31 | 25 | 141 | 30 | 34 | 32 | 36 | 28 | 160 | 32 | 37 | 35 | 40 | 30 | 174 | 35 | 41 | 38 | 44 | 32 | 190 | 38 | 45 | 42 | 49 | 35 | 209 | 41 | 49 | 45 | 53 | 37 | 225 | 44 | 53 | 48 | 57 | 39 | 241 | 47 | 57 | 52 | 62 | 42 | 260 | 
